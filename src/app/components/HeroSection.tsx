@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Button, Button2 } from "./utils/buttons";
+// import * as motion from "motion/react-client";
 const HeroSection = () => {
   return (
     <section className="w-full bg-[#E3E2E0] pb-0 py-12 px-4 sm:px-6 lg:px-20">

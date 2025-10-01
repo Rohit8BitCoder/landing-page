@@ -11,6 +11,7 @@ import {
   BlogHighlights,
 } from "./components/sections";
 import { getBlogPosts } from "@/features/blog/api";
+import BookingForm from "./components/BookingForm";
 
 export default async function Home() {
   const posts = await getBlogPosts();
@@ -25,6 +26,7 @@ export default async function Home() {
       <ProjectsShowcase posts={posts} />
       <TeamAndTestimonials />
       <BlogHighlights posts={posts} />
+      <BookingForm />
       <Footer7 />
     </div>
   );

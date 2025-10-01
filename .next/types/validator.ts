@@ -48,6 +48,12 @@ type LayoutConfig<Route extends LayoutRoutes = LayoutRoutes> = {
   handler satisfies AppPageConfig<"/blogform">
 }
 
+// Validate ../../src/app/booking/page.tsx
+{
+  const handler = {} as typeof import("../../src/app/booking/page.js")
+  handler satisfies AppPageConfig<"/booking">
+}
+
 // Validate ../../src/app/page.tsx
 {
   const handler = {} as typeof import("../../src/app/page.js")
