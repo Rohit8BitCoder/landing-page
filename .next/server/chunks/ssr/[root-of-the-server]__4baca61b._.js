@@ -331,42 +331,58 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 function Button({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+        style: {
+            backgroundColor: "var(--primary-color)",
+            color: "var(--text-color)"
+        },
         className: "bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-2 px-6 rounded-lg transition",
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/components/utils/buttons.tsx",
         lineNumber: 7,
-        columnNumber: 5
+        columnNumber: 3
     }, this);
 }
 function Button2({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+        style: {
+            backgroundColor: "var(--secondary-color)",
+            color: "var(--text-color)"
+        },
         className: "bg-white hover:bg-gray-100 text-gray-700 border border-gray-300 font-semibold py-2 px-6 rounded-lg transition",
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/components/utils/buttons.tsx",
-        lineNumber: 15,
-        columnNumber: 5
+        lineNumber: 21,
+        columnNumber: 3
     }, this);
 }
 function Button3({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+        style: {
+            backgroundColor: "var(--secondary-color)",
+            color: "var(--text-color)"
+        },
         className: "bg-transparent hover:bg-gray-100 text-gray-700 border border-black font-semibold py-2 px-6 rounded-2xl transition",
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/components/utils/buttons.tsx",
-        lineNumber: 23,
-        columnNumber: 5
+        lineNumber: 35,
+        columnNumber: 3
     }, this);
 }
 function Button4({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+        style: {
+            backgroundColor: "var(--secondary-color)",
+            color: "var(--text-color)"
+        },
         className: "bg-black hover:bg-gray-100 text-white hover:text-black border border-black font-semibold py-2 px-6 rounded-2xl transition",
         children: children
     }, void 0, false, {
         fileName: "[project]/src/app/components/utils/buttons.tsx",
-        lineNumber: 31,
-        columnNumber: 5
+        lineNumber: 49,
+        columnNumber: 3
     }, this);
 }
 }),
@@ -398,16 +414,16 @@ const HeroSection = ()=>{
                             children: "We Provide Best Business Solutions"
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/HeroSection.tsx",
-                            lineNumber: 10,
-                            columnNumber: 11
+                            lineNumber: 11,
+                            columnNumber: 6
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             className: "mt-4 text-gray-600 text-lg",
                             children: "Establish your vision and value proposition and turn them into testable prototypes."
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/HeroSection.tsx",
-                            lineNumber: 13,
-                            columnNumber: 11
+                            lineNumber: 14,
+                            columnNumber: 6
                         }, ("TURBOPACK compile-time value", void 0)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "mt-6 flex justify-center lg:justify-start gap-4",
@@ -416,27 +432,27 @@ const HeroSection = ()=>{
                                     children: "Get Consulting"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/components/HeroSection.tsx",
-                                    lineNumber: 18,
-                                    columnNumber: 13
+                                    lineNumber: 19,
+                                    columnNumber: 7
                                 }, ("TURBOPACK compile-time value", void 0)),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$utils$2f$buttons$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["Button2"], {
                                     children: "Learn more"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/components/HeroSection.tsx",
-                                    lineNumber: 19,
-                                    columnNumber: 13
+                                    lineNumber: 20,
+                                    columnNumber: 7
                                 }, ("TURBOPACK compile-time value", void 0))
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/components/HeroSection.tsx",
-                            lineNumber: 17,
-                            columnNumber: 11
+                            lineNumber: 18,
+                            columnNumber: 6
                         }, ("TURBOPACK compile-time value", void 0))
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/components/HeroSection.tsx",
-                    lineNumber: 9,
-                    columnNumber: 9
+                    lineNumber: 10,
+                    columnNumber: 5
                 }, ("TURBOPACK compile-time value", void 0)),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "lg:w-1/2 flex justify-center",
@@ -447,24 +463,24 @@ const HeroSection = ()=>{
                         height: 400
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/HeroSection.tsx",
-                        lineNumber: 25,
-                        columnNumber: 11
+                        lineNumber: 26,
+                        columnNumber: 6
                     }, ("TURBOPACK compile-time value", void 0))
                 }, void 0, false, {
                     fileName: "[project]/src/app/components/HeroSection.tsx",
-                    lineNumber: 24,
-                    columnNumber: 9
+                    lineNumber: 25,
+                    columnNumber: 5
                 }, ("TURBOPACK compile-time value", void 0))
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/components/HeroSection.tsx",
-            lineNumber: 7,
-            columnNumber: 7
+            lineNumber: 8,
+            columnNumber: 4
         }, ("TURBOPACK compile-time value", void 0))
     }, void 0, false, {
         fileName: "[project]/src/app/components/HeroSection.tsx",
-        lineNumber: 6,
-        columnNumber: 5
+        lineNumber: 7,
+        columnNumber: 3
     }, ("TURBOPACK compile-time value", void 0));
 };
 const __TURBOPACK__default__export__ = HeroSection;
@@ -730,20 +746,20 @@ function FeaturesOverview() {
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 13,
-                        columnNumber: 11
+                        columnNumber: 6
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         d: "M3 18.4v-2.796a4.3 4.3 0 0 0 .713.31A26.226 26.226 0 0 0 12 17.25c2.892 0 5.68-.468 8.287-1.335.252-.084.49-.189.713-.311V18.4c0 1.452-1.047 2.728-2.523 2.923-2.12.282-4.282.427-6.477.427a49.19 49.19 0 0 1-6.477-.427C4.047 21.128 3 19.852 3 18.4Z"
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 18,
-                        columnNumber: 11
+                        columnNumber: 6
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                 lineNumber: 7,
-                columnNumber: 9
+                columnNumber: 5
             }, this),
             name: "Business Advice",
             disc: "Essential formula for how a Business is going to compets."
@@ -760,7 +776,7 @@ function FeaturesOverview() {
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 32,
-                        columnNumber: 11
+                        columnNumber: 6
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         fillRule: "evenodd",
@@ -769,13 +785,13 @@ function FeaturesOverview() {
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 33,
-                        columnNumber: 11
+                        columnNumber: 6
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                 lineNumber: 26,
-                columnNumber: 9
+                columnNumber: 5
             }, this),
             name: "startup Business",
             disc: "Essential formula for how a Business is going to compets."
@@ -792,7 +808,7 @@ function FeaturesOverview() {
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 51,
-                        columnNumber: 11
+                        columnNumber: 6
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
                         fillRule: "evenodd",
@@ -801,13 +817,13 @@ function FeaturesOverview() {
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 52,
-                        columnNumber: 11
+                        columnNumber: 6
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                 lineNumber: 45,
-                columnNumber: 9
+                columnNumber: 5
             }, this),
             name: "financial Advice",
             disc: "Essential formula for how a Business is going to compets."
@@ -825,12 +841,12 @@ function FeaturesOverview() {
                 }, void 0, false, {
                     fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                     lineNumber: 70,
-                    columnNumber: 11
+                    columnNumber: 6
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                 lineNumber: 64,
-                columnNumber: 9
+                columnNumber: 5
             }, this),
             name: "Risk Management",
             disc: "Essential formula for how a Business is going to compets."
@@ -842,7 +858,7 @@ function FeaturesOverview() {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$components$2f$LogoSwiper$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                 lineNumber: 84,
-                columnNumber: 7
+                columnNumber: 4
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "flex flex-col mt-6 lg:flex-row gap-8 border border-gray-300 p-6 rounded-xl",
@@ -856,7 +872,7 @@ function FeaturesOverview() {
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                 lineNumber: 88,
-                                columnNumber: 11
+                                columnNumber: 6
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                                 className: "font-bold text-gray-900 text-lg sm:text-xl lg:text-2xl",
@@ -864,7 +880,7 @@ function FeaturesOverview() {
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                 lineNumber: 89,
-                                columnNumber: 11
+                                columnNumber: 6
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                 className: "mt-6 flex justify-center lg:justify-start",
@@ -873,18 +889,18 @@ function FeaturesOverview() {
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                     lineNumber: 93,
-                                    columnNumber: 13
+                                    columnNumber: 7
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                 lineNumber: 92,
-                                columnNumber: 11
+                                columnNumber: 6
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 87,
-                        columnNumber: 9
+                        columnNumber: 5
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "lg:w-1/2 flex flex-col gap-4",
@@ -899,7 +915,7 @@ function FeaturesOverview() {
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                             lineNumber: 104,
-                                            columnNumber: 17
+                                            columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                                             className: "text-lg sm:text-xl font-bold mb-2",
@@ -907,7 +923,7 @@ function FeaturesOverview() {
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                             lineNumber: 105,
-                                            columnNumber: 17
+                                            columnNumber: 9
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "text-gray-700",
@@ -915,35 +931,35 @@ function FeaturesOverview() {
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                             lineNumber: 108,
-                                            columnNumber: 17
+                                            columnNumber: 9
                                         }, this)
                                     ]
                                 }, index, true, {
                                     fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                                     lineNumber: 100,
-                                    columnNumber: 15
+                                    columnNumber: 8
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                             lineNumber: 98,
-                            columnNumber: 11
+                            columnNumber: 6
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                         lineNumber: 97,
-                        columnNumber: 9
+                        columnNumber: 5
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
                 lineNumber: 85,
-                columnNumber: 7
+                columnNumber: 4
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/components/sections/FeaturesOverview.tsx",
         lineNumber: 83,
-        columnNumber: 5
+        columnNumber: 3
     }, this);
 }
 }),
@@ -976,7 +992,7 @@ function ConsultingIntro() {
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                         lineNumber: 9,
-                        columnNumber: 9
+                        columnNumber: 5
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "absolute -bottom-4 sm:bottom-6 left-1/2 transform -translate-x-1/2 lg:left-4 lg:translate-x-0 bg-yellow-500 p-5 sm:p-6 rounded-xl shadow-2xl w-11/12 sm:w-80 lg:w-72",
@@ -996,56 +1012,57 @@ function ConsultingIntro() {
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                                             lineNumber: 25,
-                                            columnNumber: 15
+                                            columnNumber: 8
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                                         lineNumber: 19,
-                                        columnNumber: 13
+                                        columnNumber: 7
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                         className: "text-black font-bold text-sm sm:text-base",
                                         children: [
-                                            "Rohit Negi, ",
+                                            "Rohit Negi,",
+                                            " ",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: "text-red-700 font-bold",
                                                 children: "Founder"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                                                lineNumber: 32,
-                                                columnNumber: 27
+                                                lineNumber: 33,
+                                                columnNumber: 8
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                                         lineNumber: 31,
-                                        columnNumber: 13
+                                        columnNumber: 7
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                                 lineNumber: 18,
-                                columnNumber: 11
+                                columnNumber: 6
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                 className: "text-black text-xs sm:text-sm ",
                                 children: "“Just one small positive thought in the morning can change your whole day“"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                                lineNumber: 35,
-                                columnNumber: 11
+                                lineNumber: 36,
+                                columnNumber: 6
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                         lineNumber: 17,
-                        columnNumber: 9
+                        columnNumber: 5
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/components/ConsultingIntro.tsx",
                 lineNumber: 8,
-                columnNumber: 7
+                columnNumber: 4
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "lg:w-1/2 w-full text-center lg:text-left",
@@ -1055,24 +1072,24 @@ function ConsultingIntro() {
                         children: "Features"
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                        lineNumber: 44,
-                        columnNumber: 9
+                        lineNumber: 45,
+                        columnNumber: 5
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                         className: "font-bold text-gray-900  text-3xl sm:text-4xl lg:text-5xl mb-5 leading-snug",
                         children: "We Are Business Consulting & Credit Repair Experts."
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                        lineNumber: 45,
-                        columnNumber: 9
+                        lineNumber: 46,
+                        columnNumber: 5
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-black text-sm sm:text-base mb-6 leading-relaxed",
                         children: "We are dedicated business consulting and credit repair experts committed to helping you achieve your financial goals. Our team provides strategic guidance to optimize your business operations and delivers personalized credit repair solutions to improve your financial standing."
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                        lineNumber: 48,
-                        columnNumber: 9
+                        lineNumber: 49,
+                        columnNumber: 5
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "flex justify-center lg:justify-start",
@@ -1080,25 +1097,25 @@ function ConsultingIntro() {
                             children: "Learn More"
                         }, void 0, false, {
                             fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                            lineNumber: 52,
-                            columnNumber: 11
+                            lineNumber: 57,
+                            columnNumber: 6
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                        lineNumber: 51,
-                        columnNumber: 9
+                        lineNumber: 56,
+                        columnNumber: 5
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/components/ConsultingIntro.tsx",
-                lineNumber: 43,
-                columnNumber: 7
+                lineNumber: 44,
+                columnNumber: 4
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/components/ConsultingIntro.tsx",
         lineNumber: 6,
-        columnNumber: 5
+        columnNumber: 3
     }, this);
 }
 }),

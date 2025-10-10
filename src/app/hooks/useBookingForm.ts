@@ -56,3 +56,4 @@ export function useBookingForm() {
 
   return { formData, handleChange, handleSubmit, loading };
 }
+

@@ -36,6 +36,30 @@ type LayoutConfig<Route extends LayoutRoutes = LayoutRoutes> = {
 }
 
 
+// Validate ../../src/app/admin/dashboard/page.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/dashboard/page.js")
+  handler satisfies AppPageConfig<"/admin/dashboard">
+}
+
+// Validate ../../src/app/admin/login/page.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/login/page.js")
+  handler satisfies AppPageConfig<"/admin/login">
+}
+
+// Validate ../../src/app/admin/signup/page.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/signup/page.js")
+  handler satisfies AppPageConfig<"/admin/signup">
+}
+
+// Validate ../../src/app/admin/theme/page.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/theme/page.js")
+  handler satisfies AppPageConfig<"/admin/theme">
+}
+
 // Validate ../../src/app/blog/[id]/page.tsx
 {
   const handler = {} as typeof import("../../src/app/blog/[id]/page.js")
@@ -65,6 +89,36 @@ type LayoutConfig<Route extends LayoutRoutes = LayoutRoutes> = {
 
 
 
+
+// Validate ../../src/app/admin/dashboard/layout.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/dashboard/layout.js")
+  handler satisfies LayoutConfig<"/admin/dashboard">
+}
+
+// Validate ../../src/app/admin/layout.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/layout.js")
+  handler satisfies LayoutConfig<"/admin">
+}
+
+// Validate ../../src/app/admin/login/layout.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/login/layout.js")
+  handler satisfies LayoutConfig<"/admin/login">
+}
+
+// Validate ../../src/app/admin/signup/layout.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/signup/layout.js")
+  handler satisfies LayoutConfig<"/admin/signup">
+}
+
+// Validate ../../src/app/admin/theme/layout.tsx
+{
+  const handler = {} as typeof import("../../src/app/admin/theme/layout.js")
+  handler satisfies LayoutConfig<"/admin/theme">
+}
 
 // Validate ../../src/app/layout.tsx
 {

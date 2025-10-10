@@ -5,7 +5,7 @@ import { useState } from "react";
 import { checkConsul } from "@/lib/supabase/checkConsultation";
 export default function BookingTracker() {
   const [bookingId, setBookingId] = useState("");
-  const [result, setResult] = useState<any>(null);
+  const [result, setResult] = useState<{ success: boolean; name?: string; email?: string; consultationType?: string; preferredData?: string; preferredTime?: string } | null>(null);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();

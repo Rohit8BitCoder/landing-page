@@ -109,6 +109,13 @@
 }
 
 :root {
+  /* Dynamic theme variables - will be overridden by ThemeContext */
+  --primary-color: #3B82F6;
+  --secondary-color: #10B981;
+  --background-color: #FFFFFF;
+  --text-color: #1F2937;
+  --accent-color: #F59E0B;
+
   /* Accent colors */
   --brand: oklch(66.5% 0.1804 47.04);
   --brand-foreground: oklch(75.77% 0.159 55.91);
@@ -158,6 +165,13 @@
 }
 
 .dark {
+  /* Dynamic theme variables for dark mode */
+  --primary-color: #60A5FA;
+  --secondary-color: #34D399;
+  --background-color: #1F2937;
+  --text-color: #F9FAFB;
+  --accent-color: #FBBF24;
+
   /* Accent colors */
   --brand: oklch(83.6% 0.1177 66.87);
   --brand-foreground: oklch(75.77% 0.159 55.91);
@@ -212,4 +226,37 @@
   body {
     @apply bg-background text-foreground;
   }
+}
+
+/* Utility classes for dynamic theme colors */
+.bg-primary-dynamic {
+  background-color: var(--primary-color);
+}
+
+.bg-secondary-dynamic {
+  background-color: var(--secondary-color);
+}
+
+.bg-background-dynamic {
+  background-color: var(--background-color);
+}
+
+.text-primary-dynamic {
+  color: var(--primary-color);
+}
+
+.text-secondary-dynamic {
+  color: var(--secondary-color);
+}
+
+.text-dynamic {
+  color: var(--text-color);
+}
+
+.border-primary-dynamic {
+  border-color: var(--primary-color);
+}
+
+.border-secondary-dynamic {
+  border-color: var(--secondary-color);
 }
